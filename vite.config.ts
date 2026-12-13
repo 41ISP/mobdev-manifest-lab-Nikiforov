@@ -3,5 +3,5 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/mobdev-ts-entity-lab-Nikiforov/'
+  base: './'
 })
