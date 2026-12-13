@@ -1,5 +1,5 @@
 {
-  "name": "entity-builder",
+  "name": "horses-manifest",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -7,20 +7,34 @@
     "dev": "vite --host",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "npm run build && npx gh-pages -d dist -f"
   },
   "dependencies": {
-    "axios": "^1.20.0",
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/core": "^8.6.2",
+    "@capacitor/splash-screen": "^8.0.2",
+    "axios": "^1.21.0",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "zustand": "^5.0.16"
   },
   "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.6.2",
     "@types/node": "^24.19.2",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
+    "@vite-pwa/assets-generator": "^2.0.0",
     "@vitejs/plugin-react": "^6.1.2",
+    "gh-pages": "^6.3.0",
     "oxlint": "^1.88.0",
     "typescript": "~6.0.3",
     "vite": "^8.3.4"
+  },
+  "homepage": "https://41isp.github.io/mobdev-manifest-lab-Nikiforov/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/41ISP/mobdev-manifest-lab-Nikiforov.git"
   }
 }
